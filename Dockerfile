@@ -41,7 +41,7 @@ EXPOSE 22
 RUN echo '#!/bin/bash\n\
 /usr/sbin/sshd\n\
 echo "Starting ngrok..."\n\
-ngrok tcp 22 --log=stdout &\n\
+ngrok tcp 8388 --log=stdout &\n\
 NGROK_PID=$!\n\
 sleep 10\n\
 if ps -p $NGROK_PID > /dev/null; then\n\
